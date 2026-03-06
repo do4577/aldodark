@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { background-color: #050000; color: #ff0000; font-family: 'Courier New', monospace; overflow: hidden; }
+  .glitch { font-size: 50px; font-weight: bold; text-transform: uppercase; position: relative; text-shadow: 0.05em 0 0 rgba(255,0,0,.75), -0.025em -0.05em 0 rgba(0,255,0,.75), 0.025em 0.05em 0 rgba(0,0,255,.75); animation: glitch 500ms infinite; }
+  @keyframes glitch { 0% { transform: translate(0); } 20% { transform: translate(-5px, 5px); } 40% { transform: translate(-5px, -5px); } 60% { transform: translate(5px, 5px); } 80% { transform: translate(5px, -5px); } 100% { transform: translate(0); } }
+  .scare { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; }
+</style>
+</head>
+<body>
+  <div class="scare">
+    <h1 class="glitch">ALDOBLACKHEAT</h1>
+    <p>YOU ARE NOT ALONE... 💀</p>
+    <p>WE ARE WATCHING YOU... ☠️</p>
+  </div>
+</body>
+</html>
